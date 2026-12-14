@@ -1,6 +1,6 @@
 {
   "name": "log-insights",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Local HTML reports from your Claude Code logs: which skills and subagents you actually use, and where tool calls fail (with a Claude in Chrome breakdown).",
   "author": { "name": "Beatsex" },
   "license": "MIT",

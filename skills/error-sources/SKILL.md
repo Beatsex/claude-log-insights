@@ -1,6 +1,6 @@
 ---
 name: error-sources
-description: Analyze all past Claude Code chats for failed tool calls and API errors, group them by cause (missing files, shell syntax, blocked actions, browser and Claude in Chrome failures...), write a local HTML report and suggest concrete fixes. Use when the user asks why Claude keeps failing, wants an error report, error sources or "Fehlerquellen", or asks how to reduce failed tool calls.
+description: Analyze all past Claude Code chats for failed tool calls and API errors, group them by cause (missing files, shell syntax, blocked actions, browser and Claude in Chrome failures...), write a local HTML report and suggest concrete fixes. Use when the user asks why their tool calls fail, why Claude keeps failing or making the same mistakes, what goes wrong across their sessions, wants an error report, error sources or "Fehlerquellen", or asks how to reduce failed tool calls, even when no error is in the current conversation.
 ---
 
 # Error sources

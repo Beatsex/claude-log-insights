@@ -1,6 +1,6 @@
 ---
 name: skill-usage
-description: Build a local HTML dashboard of which skills, slash commands and subagents the user actually uses, per day and project, with session tokens, and list installed plugins and skills that were never called. Use when the user asks which skills they use, wants a skill or plugin usage dashboard, or wants to know what to uninstall.
+description: Build a local HTML dashboard of which skills, slash commands and subagents the user actually uses, per day and project, with session tokens, and list installed plugins and skills that were never called. Use when the user asks which skills, plugins or subagents they use or never use, wants a skill or plugin usage dashboard or statistics, or wants to know which plugins to uninstall.
 ---
 
 # Skill usage
