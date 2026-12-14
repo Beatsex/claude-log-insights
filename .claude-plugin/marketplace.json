@@ -1,0 +1,12 @@
+{
+  "name": "log-insights",
+  "owner": { "name": "Beatsex" },
+  "metadata": { "description": "Local HTML reports from your Claude Code logs: skill usage and error sources." },
+  "plugins": [
+    {
+      "name": "log-insights",
+      "source": "./",
+      "description": "Local HTML reports from your Claude Code logs: skill usage and error sources."
+    }
+  ]
+}
